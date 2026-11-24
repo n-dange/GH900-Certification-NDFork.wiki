@@ -1,0 +1,1 @@
+The project follows a simple GitHub-centric workflow where contributors work locally and collaborate through Pull Requests.
